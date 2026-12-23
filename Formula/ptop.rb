@@ -1,8 +1,8 @@
 class Ptop < Formula
   desc "Lightweight thermal and system monitor for Apple Silicon Macs"
   homepage "https://github.com/ryan-voitiskis/ptop"
-  url "https://github.com/ryan-voitiskis/ptop/releases/download/v0.2.0/ptop-v0.2.0-aarch64-apple-darwin.tar.gz"
-  sha256 "46f9a48ce98ed01bd0dff375cbc56ac507eae44eb9561fdde56190c4ec62e8bf"
+  url "https://github.com/ryan-voitiskis/ptop/releases/download/v0.2.1/ptop-v0.2.1-aarch64-apple-darwin.tar.gz"
+  sha256 "81687789a8e92417b908e9a315e6bda4580933b37b9b229015c073ee705fa2d1"
   license "MIT"
 
   depends_on arch: :arm64
