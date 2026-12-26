@@ -1,8 +1,8 @@
 class Ptop < Formula
   desc "Lightweight thermal and system monitor for Apple Silicon Macs"
   homepage "https://github.com/ryan-voitiskis/ptop"
-  url "https://github.com/ryan-voitiskis/ptop/releases/download/v0.2.1/ptop-v0.2.1-aarch64-apple-darwin.tar.gz"
-  sha256 "81687789a8e92417b908e9a315e6bda4580933b37b9b229015c073ee705fa2d1"
+  url "https://github.com/ryan-voitiskis/ptop/releases/download/v0.2.2/ptop-v0.2.2-aarch64-apple-darwin.tar.gz"
+  sha256 "4962ce93086938e5bb078e8e1d1caf49a24f8a7bad24613822cbf7b65ec0ef51"
   license "MIT"
 
   depends_on arch: :arm64
@@ -14,7 +14,7 @@ class Ptop < Formula
   end
 
   test do
-    assert_match "ptop #{version}", shell_output("#{bin}/ptop --version")
+    assert_equal "ptop #{version}\n", shell_output("#{bin}/ptop --version")
     reading = shell_output("#{bin}/ptop --once")
     assert_match "Hotspot", reading
     assert_match "macOS thermal pressure", reading
